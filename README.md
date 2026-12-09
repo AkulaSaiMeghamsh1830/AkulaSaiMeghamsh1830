@@ -172,59 +172,26 @@ Python,pandas,numpy,matplotlib,seaborn,scikit-learn,jupyter
 
 
 
-## 📊 GitHub Dashboard
+## 📊 GitHub Dashboard  
 
 <div align="center">
 
-  <!-- GitHub Profile Summary -->
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meghamsh1830&theme=github_dark"
-    width="100%"
-    alt="GitHub Profile Summary"
-  />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AkulaSaiMeghamsh1830&theme=github_dark" />
 
-  <!-- GitHub Statistics -->
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=meghamsh1830&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00F7FF&icon_color=00F7FF&text_color=ffffff&cache_seconds=86400"
-    height="180"
-    alt="GitHub Statistics"
-  />
+<img src="https://github-readme-stats.vercel.app/api?username=AkulaSaiMeghamsh1830&show_icons=true&theme=transparent&hide_border=true&title_color=00F7FF&icon_color=00F7FF&text_color=ffffff" height="180"/>
+<img src="https://streak-stats.demolab.com?user=AkulaSaiMeghamsh1830&theme=transparent&hide_border=true&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" height="180"/>
 
-  <!-- Top Languages -->
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghamsh1830&layout=compact&hide_border=true&bg_color=0d1117&title_color=00F7FF&text_color=ffffff&cache_seconds=86400"
-    height="180"
-    alt="Top Programming Languages"
-  />
-
-  <!-- Contribution Activity -->
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=meghamsh1830&bg_color=0d1117&color=00F7FF&line=00F7FF&point=ffffff&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Activity"
-  />
-
-  <!-- Contribution Streak -->
-  <img
-    src="https://streak-stats.demolab.com?user=meghamsh1830&theme=dark&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=ffffff&dates=ffffff&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Streak"
-  />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkulaSaiMeghamsh1830&layout=compact&theme=transparent&hide_border=true&title_color=00F7FF&text_color=ffffff" height="150"/>
 
 </div>
 
----
 
 <div align="center">
 
-**Thanks for visiting my GitHub profile!**
 
-Open to opportunities and collaboration.
+Appreciate your visit. Open to opportunities and collaboration.  
 
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00F7FF,100:0d1117&height=15&section=footer"
-  width="100%"
-  alt="Footer"
-/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00F7FF,100:0d1117&height=15&section=footer" width="100%"/>
+
 
 </div>
