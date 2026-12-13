@@ -146,7 +146,18 @@ Python,pandas,numpy,matplotlib,seaborn,scikit-learn,jupyter
 🔗 [View Project](https://github.com/AkulaSaiMeghamsh1830/Covid19-data-analysis.git)  
 
 ---
+### Apps-Script-Event-Expense-Tracker 
 
+**Description:**  
+A cloud-hosted, mobile friendly bill and expense tracker built on Google Sheets, Google Drive, and Google Apps Script. Designed to manage purchases, receipts, and budgets for family functions—with a full management interface for the organizer and a secure, view-only live report link for family members. 
+
+**Tools:**  
+Google Apps Script, Google Sheets, Google Drive, HTML5, CSS3, JavaScript, Node.js, PDF, Excel. 
+
+**Status & Link:**  
+🔗 [View Project](https://github.com/AkulaSaiMeghamsh1830/Apps-Script-Event-Expense-Tracker.git)
+
+---
 ## 🏆 Achievements  
 
 - 2nd Runner-Up, MARKXXIV Hackathon  
